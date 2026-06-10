@@ -24,6 +24,7 @@
 
 - Other Tools
   - [yap](https://github.com/bmlt-enabled/yap.git) - Find meetings or someone to talk to over the phone leveraging a BMLT root server.
+  - [bmlt-mcp-server](https://github.com/jbonjour/bmlt-mcp-server) - MCP server enabling AI assistants (Claude, etc.) to search NA meetings via natural language using the BMLT semantic API.
   - [yap-fbmessenger-bot](https://github.com/bmlt-enabled/lettuce.git) - Query a Yap instance from a Facebook Messenger bot.
   - [bmlt-notify-php](https://github.com/bmlt-enabled/bmlt-notify-php.git) - sends an email of changes in a BMLT server, to be run as CRON job.
   - [bmlt-portal](https://github.com/bmlt-enabled/bmlt-portal.git) - offers easy access to meeting changes in a root server as well as proof reports.
